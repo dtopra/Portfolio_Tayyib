@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniyal Ahmed — Tayyib, a real-time AI master of ceremonies</title>
+<meta name="description" content="Tayyib: a real-time multilingual AI master of ceremonies, built and operated solo, live at international forums in front of up to 1,800 people.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FBFAF7;
+    --ink:#1C1B19;
+    --muted:#6F6A62;
+    --line:#E7E2D8;
+    --accent:#1F5E57;
+    --tile:#F1EEE7;
+    --maxw:760px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    font-size:17px;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+  h1,h2,h3,.fig-n{font-family:'Fraunces',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.12;color:var(--ink);}
+  a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1.5px;}
+  a:hover{color:var(--accent);}
+  .eyebrow{font-family:'Inter';font-size:12px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);}
+
+  header{padding:72px 0 0;}
+  header h1{font-size:46px;font-weight:600;margin-bottom:10px;}
+  .role{font-size:18px;color:var(--muted);margin-bottom:18px;}
+  .contact{font-size:14.5px;color:var(--muted);}
+  .contact a{color:var(--muted);text-decoration-color:var(--line);}
+  .rule{height:1px;background:var(--line);margin:34px 0;}
+
+  .lede{font-size:21px;line-height:1.6;color:var(--ink);}
+  .lede .em{font-family:'Fraunces',serif;font-style:italic;}
+
+  figure{margin:0;}
+  .hero-fig{margin-top:30px;}
+  .hero-fig img,.cert img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px;}
+  figcaption{font-size:13.5px;color:var(--muted);margin-top:10px;line-height:1.5;}
+
+  .figs{display:flex;flex-wrap:wrap;gap:0;margin:38px 0 4px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .fig{flex:1 1 140px;padding:20px 18px;border-right:1px solid var(--line);}
+  .fig:last-child{border-right:none;}
+  .fig-n{font-size:30px;font-weight:500;color:var(--accent);}
+  .fig-l{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.45;}
+
+  section{padding:56px 0 0;}
+  section h2{font-size:28px;margin-bottom:8px;}
+  section .sub{color:var(--muted);margin-bottom:28px;}
+  p+p{margin-top:16px;}
+
+  .video{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border:1px solid var(--line);border-radius:6px;background:#000;}
+  .video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;}
+  .vcap{margin:12px 0 0;}
+  .vcap .vtitle{font-family:'Fraunces',serif;font-size:18px;}
+  .vcap .vmeta{font-size:14px;color:var(--muted);margin-top:2px;}
+  .vblock{margin-bottom:40px;}
+  .vblock:last-child{margin-bottom:0;}
+
+  .pipe{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin-top:8px;}
+  .chip{border:1px solid var(--line);border-radius:6px;padding:10px 12px;background:#fff;flex:1 1 0;min-width:104px;}
+  .chip .t{font-size:13.5px;font-weight:600;}
+  .chip .s{font-size:11.5px;color:var(--muted);margin-top:2px;}
+  .chip-arrow{align-self:center;color:var(--accent);font-size:15px;}
+
+  .items{margin-top:8px;}
+  .item{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line);}
+  .item:last-child{border-bottom:1px solid var(--line);}
+  .item .nm{font-family:'Fraunces',serif;font-size:17px;flex:0 0 160px;}
+  .item .nm .tag{display:block;font-family:'Inter';font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--accent);margin-top:3px;}
+  .item .ds{font-size:15.5px;color:var(--muted);flex:1;}
+
+  .aside{border-left:2px solid var(--accent);padding:6px 0 6px 22px;margin-top:8px;}
+  .aside p{font-size:16.5px;color:var(--ink);}
+  .aside p+p{margin-top:12px;}
+  .aside .muted{color:var(--muted);}
+
+  .twocol{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px;align-items:start;}
+  .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:8px;}
+  .tile{overflow:hidden;border:1px solid var(--line);border-radius:6px;}
+  .tile img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;}
+  .tile figcaption{padding:9px 12px 11px;margin:0;}
+
+  footer{padding:60px 0 72px;}
+  footer .rule{margin:0 0 22px;}
+  footer p{font-size:14.5px;color:var(--muted);}
+  footer a{color:var(--muted);}
+
+  @media (max-width:620px){
+    header h1{font-size:36px;}
+    .lede{font-size:19px;}
+    .gallery,.twocol{grid-template-columns:1fr;}
+    .item{flex-direction:column;gap:4px;}
+    .item .nm{flex-basis:auto;}
+    .chip-arrow{display:none;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow">Case study</div>
+    <h1>Tayyib</h1>
+    <div class="role">A real-time, multilingual AI master of ceremonies — built and operated solo.</div>
+    <div class="contact">Daniyal Ahmed &nbsp;·&nbsp; daniyaltopra@gmail.com &nbsp;·&nbsp; <a href="https://linkedin.com/in/dtopra">linkedin.com/in/dtopra</a></div>
+  </header>
+
+  <div class="rule"></div>
+
+  <p class="lede">Handed a one-sentence brief and no team, I built <span class="em">Tayyib</span> — an AI host that listens to a speaker in real time, acknowledges them in English, Arabic, and French, and speaks it back live on stage. It has co-presented international forums in front of audiences of up to 1,800.</p>
+
+  <figure class="hero-fig">
+    <img src="LHF_Tayyib.jpeg" alt="Tayyib running live at London Halal Forum 2025, its trilingual acknowledgement of co-host Efnan Han shown on the main stage screen" loading="lazy">
+    <figcaption>Tayyib live at London Halal Forum 2025 — on the main screen, its trilingual acknowledgement of co-host Efnan Han (TRT World) as she speaks at the podium.</figcaption>
+  </figure>
+
+  <div class="figs">
+    <div class="fig"><div class="fig-n">~1,800</div><div class="fig-l">live audience, Makkah 2026</div></div>
+    <div class="fig"><div class="fig-n">3</div><div class="fig-l">languages, synced on stage</div></div>
+  </div>
+
+  <section>
+    <div class="eyebrow">On stage</div>
+    <h2>See it run, live</h2>
+    <p class="sub">Three forums in three months, each clip cued to the Tayyib segment.</p>
+
+    <div class="vblock">
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VR9b1HzGMHc?start=1815" title="London Halal Forum 2025" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <div class="vcap"><div class="vtitle">London Halal Forum 2025 — stage debut</div><div class="vmeta">Co-hosted the opening ceremony alongside TRT World's Efnan Han. Watch 30:15–1:20:00.</div></div>
+    </div>
+
+    <div class="vblock">
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/MBb_fg2dVhM?start=30" title="Sustainable Tourism Forum Karachi 2026" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <div class="vcap"><div class="vtitle">Sustainable Tourism Forum, Karachi 2026</div><div class="vmeta">A full live run with the guardrails added after London. Watch 0:30–24:00.</div></div>
+    </div>
+
+    <div class="vblock">
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/_VNtWio4ieM?start=130" title="Makkah Halal Forum 2026" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <div class="vcap"><div class="vtitle">Makkah Halal Forum 2026 — ~1,800 attendees</div><div class="vmeta">A deliberately scoped-down deployment that ran without a hitch. Watch 2:10–8:20.</div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">How it works</div>
+    <h2>A live pipeline, not a single call</h2>
+    <p class="sub">During an event I run it from an operator console; the audience sees a stage display. Audio in, acknowledgement out, in three languages, in seconds.</p>
+    <div class="pipe">
+      <div class="chip"><div class="t">Microphone</div><div class="s">browser, VAD</div></div>
+      <div class="chip-arrow">→</div>
+      <div class="chip"><div class="t">Speech-to-text</div><div class="s">streaming ASR</div></div>
+      <div class="chip-arrow">→</div>
+      <div class="chip"><div class="t">LLM</div><div class="s">speaker context</div></div>
+      <div class="chip-arrow">→</div>
+      <div class="chip"><div class="t">Voice</div><div class="s">ElevenLabs TTS</div></div>
+      <div class="chip-arrow">→</div>
+      <div class="chip"><div class="t">Stage display</div><div class="s">EN / AR / FR captions</div></div>
+    </div>
+    <p style="margin-top:18px;font-size:15px;color:var(--muted);">Built with Claude Code, on a Python/FastAPI back end with a React front end over WebSockets.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">Teaching</div>
+    <h2>Future Ready Halal</h2>
+    <p class="sub">An AI workshop series I co-founded for non-technical audiences.</p>
+    <p>I taught agentic frameworks and AI memory to 25–30 business owners at Makkah Halal Forum 2026 (with the SIFR Initiative), and facilitated a workshop, "Intelligent Economies: AI &amp; Digital Transformation for SMEs and Startups," at the 2nd IEEE Karachi Humanitarian Technology Conference, held at Mohammad Ali Jinnah University.</p>
+    <div class="twocol">
+      <figure class="tile">
+        <img src="Daniyal_MHF_workshop.jpeg" alt="Daniyal Ahmed leading a Future Ready Halal workshop session at Makkah Halal Forum 2026" loading="lazy">
+        <figcaption>Leading a session — Makkah Halal Forum 2026.</figcaption>
+      </figure>
+      <figure class="tile">
+        <img src="MHF-Operator.jpg" alt="Daniyal operating Tayyib from the production stand at Makkah Halal Forum 2026" loading="lazy">
+        <figcaption>Running Tayyib from the production stand — Makkah 2026.</figcaption>
+      </figure>
+    </div>
+    <figure class="cert" style="margin-top:18px;">
+      <img src="IEEE_Cert.jpg" alt="IEEE Certificate of Appreciation presented to Daniyal Ahmed as workshop facilitator" loading="lazy">
+      <figcaption>IEEE Certificate of Appreciation — Trainer / Workshop Facilitator, "Intelligent Economies: AI &amp; Digital Transformation for SMEs and Startups," 2nd IEEE Karachi Humanitarian Technology Conference, Mohammad Ali Jinnah University, 15–16 May 2026.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <div class="eyebrow">On the ground</div>
+    <h2>From the room</h2>
+    <div class="gallery">
+      <figure class="tile">
+        <img src="MHF_Tayyib.jpeg" alt="Tayyib displayed on the main stage at Makkah Halal Forum 2026" loading="lazy">
+        <figcaption>On the main stage — Makkah Halal Forum 2026.</figcaption>
+      </figure>
+      <figure class="tile">
+        <img src="LHF_Pic.jpeg" alt="Daniyal Ahmed with TRT World's Efnan Han at London Halal Forum 2025" loading="lazy">
+        <figcaption>With co-host Efnan Han (TRT World) — London 2025.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <footer>
+    <div class="rule"></div>
+    <p><strong style="color:var(--ink);">Daniyal Ahmed</strong> &nbsp;·&nbsp; daniyaltopra@gmail.com &nbsp;·&nbsp; <a href="https://linkedin.com/in/dtopra">linkedin.com/in/dtopra</a></p>
+    <p style="margin-top:8px;">US citizen, open to relocation. Built with Claude Code, which is also my daily environment for planning, shipping, and documentation.</p>
+  </footer>
+
+</div>
+</body>
+</html>
